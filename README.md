@@ -168,9 +168,3 @@ Test-Store-ECom/
 ![Order](https://github.com/user-attachments/assets/6cce085c-b692-4195-b7cd-8c4e7d2b7396)
 
 
-
-## Contact
-
-### Email : sunilrajendhran@gmail.com
-
-### LinkedIn : https://www.linkedin.com/in/sunil-r-a70040314
